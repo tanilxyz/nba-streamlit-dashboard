@@ -75,7 +75,7 @@ def load_data(uploaded_file=None):
     if uploaded_file is not None:
         df = pd.read_csv(uploaded_file)
     else:
-        df = pd.read_csv("C:/Users/tanil/Downloads/DAL-Dash/nba_cleaned.csv")
+        df = pd.read_csv("nba_cleaned.csv")
 
     # Clean column names a bit
     df.columns = [c.strip() for c in df.columns]
